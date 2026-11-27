@@ -5,5 +5,5 @@
  * Tus usuarios siguen entrando por la misma dirección de GitHub.
  */
 window.PULSO_INICIO = {
-  url: 'https://script.google.com/macros/s/AKfycby1mvjVeTemnkkCo4v4RxctAzFZqacMCJ8I0Lr6AUxm8K4-PnstlQfJXAE0yJn9SVh9Ew/exec'
+  url: 'https://script.google.com/macros/s/AKfycbwzFGVTL5Ju06JLHmBWdjlIyehgN2tf1o8Mt9kqdZMS9MQzKlkN2OIHhrWkQXf-lOWq4w/exec'
 };

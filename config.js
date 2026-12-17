@@ -5,5 +5,5 @@
  * Si haces una implementación NUEVA (no una versión nueva de la misma), pega aquí el link nuevo.
  */
 window.PULSO = {
-  url: 'https://script.google.com/macros/s/AKfycbziVFnf6-rCqcjSF-9FmLYidzbIdxqoHKCxNOD5bl5tQcZ5M-JcMekUgXuTT5MnU0X8xg/exec'
+  url: 'https://script.google.com/macros/s/AKfycbxMxvicR5-1DX2ryFxWcmTExn4jv9HXQnnxnDuYcl2wtc7LHb0tN_qIql5VnH7kLu95_w/exec'
 };

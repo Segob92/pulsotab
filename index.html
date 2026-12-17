@@ -65,7 +65,7 @@
     <button class="go" type="submit" id="bEntrar">Entrar</button>
     <p class="nota">¿Olvidaste tu contraseña? Pide al administrador que la restablezca: te dará una temporal.</p>
   </form>
-  <p class="nota pie">Después de 5 intentos fallidos la cuenta se bloquea 15 minutos.<br>La sesión se cierra sola tras 6 horas sin usar Pulso.</p>
+  <p class="nota pie">Después de 5 intentos fallidos la cuenta se bloquea 15 minutos.<br>La sesión se cierra sola tras 6 horas sin usar Pulso.<br><span style="opacity:.6">Versión 2 · acceso con usuario y contraseña</span></p>
 </main>
 
 <main class="caja" id="vCambiar" hidden>
@@ -205,7 +205,7 @@
       $('iCla').focus();
     }).catch(function (e) { vista('vEntrar'); error('eEntrar', e.message); });
   }
-  if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+  if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').then(function (r) { r.update(); }).catch(function () {}); });
 })();
 </script>
 </body>

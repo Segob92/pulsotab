@@ -1,7 +1,7 @@
-/* Permite instalar Pulso en el celular. Guarda solo la página y el logo; la lista de
-   personas siempre se pide en vivo (nunca se queda vieja). */
-const CACHE = 'pulso-inicio-v1';
-const BASE = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'img/icono-192.png', 'img/logo.svg'];
+/* Permite instalar Pulso en el celular. Guarda solo la página de entrada y los íconos;
+   todo lo demás (datos y pantallas) siempre se pide en vivo a Pulso. */
+const CACHE = 'pulso-v2';
+const BASE = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'img/icono-192.png', 'img/favicon-32.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

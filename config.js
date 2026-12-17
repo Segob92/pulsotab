@@ -1,9 +1,9 @@
 /*
- * PULSO TABASCO · Configuración de la página de inicio
- * ÚNICO dato que cambias: el link /exec del proyecto "Pulso Inicio" (Apps Script).
- * Si migras de cuenta o creas una implementación nueva del inicio, pega aquí el link nuevo.
- * Tus usuarios siguen entrando por la misma dirección de GitHub.
+ * PULSO TABASCO · Configuración de la página
+ * ÚNICO dato que cambias: el link /exec del proyecto de Apps Script de Pulso
+ * (Implementar → Gestionar implementaciones → URL de la aplicación web).
+ * Si haces una implementación NUEVA (no una versión nueva de la misma), pega aquí el link nuevo.
  */
-window.PULSO_INICIO = {
-  url: 'https://script.google.com/macros/s/AKfycbx6t2KT1y2FNxanlglRJlZ9yz51w_w0D-e3pihTl0IST8-d_axEcZIsPWXJtIXEtuQv/exec'
+window.PULSO = {
+  url: 'PEGA_AQUI_EL_LINK_EXEC_DE_PULSO'
 };

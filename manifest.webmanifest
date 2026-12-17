@@ -1,12 +1,12 @@
 {
   "name": "Pulso Tabasco",
   "short_name": "Pulso",
-  "description": "Monitoreo de medios · Secretaría de Gobierno",
+  "description": "Pulso Tabasco · Subsecretaría de Gobierno",
   "lang": "es-MX",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F6F3EF",
+  "background_color": "#4A1828",
   "theme_color": "#691C32",
   "icons": [
     { "src": "img/icono-192.png", "sizes": "192x192", "type": "image/png" },
